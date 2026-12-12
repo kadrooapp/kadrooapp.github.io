@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kamu Alım Takip | Resmi ilan bağlantıları</title>
+<meta name="description" content="Kamu personel alımı ilanlarının resmi kaynak bağlantıları. Kadro, KPSS şartı ve son başvuru tarihi tek yerde.">
+<meta name="theme-color" content="#F3EEE3">
+<meta name="robots" content="noarchive">
+<link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:Fraunces;src:url(fonts/Fraunces.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/InstrumentSans.ttf);font-weight:400 700;font-display:swap}
+:root{--kagit:#F3EEE3;--murekkep:#151515;--fosfor:#FFE14A;--kursun:#5E5A52;--beyaz:#fff;--kenar:#E9E2D3}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kagit);color:var(--murekkep);font:400 17px/1.5 "Instrument Sans",system-ui,sans-serif}
+.sar{max-width:640px;margin:0 auto;padding:28px 16px 56px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+header img{width:56px;height:56px;border-radius:50%}
+.marka{font:800 22px/1.1 Fraunces,serif;font-variation-settings:"opsz" 9,"SOFT" 0,"WONK" 0}
+.alt{color:var(--kursun);font-size:15px}
+h1{font:800 34px/1.12 Fraunces,serif;font-variation-settings:"opsz" 9,"SOFT" 0,"WONK" 0;margin:0 0 10px}
+h1 mark{background:linear-gradient(transparent 12%,var(--fosfor) 12%,var(--fosfor) 88%,transparent 88%);padding:0 .12em;margin:0 -.12em;color:inherit}
+.giris{color:var(--kursun);margin:0 0 26px}
+article{background:var(--beyaz);border:2px solid var(--kenar);border-radius:22px;padding:22px 20px 18px;margin-bottom:16px}
+.ust{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.kurum{font:700 13px/1 "Instrument Sans";letter-spacing:.09em;text-transform:uppercase;color:var(--kursun)}
+.etiket{background:var(--fosfor);font:700 13px/1 "Instrument Sans";padding:7px 12px;border-radius:99px;white-space:nowrap}
+article h2{font:800 26px/1.18 Fraunces,serif;font-variation-settings:"opsz" 9,"SOFT" 0,"WONK" 0;margin:0 0 12px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0}
+.chips li{border:2px solid var(--kenar);border-radius:99px;padding:5px 12px;font-size:14.5px;font-weight:600}
+dl{margin:0 0 16px;display:grid;gap:8px}
+dl div{display:flex;justify-content:space-between;gap:14px;border-top:1px solid var(--kenar);padding-top:8px}
+dt{color:var(--kursun);font-size:14.5px}
+dd{margin:0;font-weight:600;text-align:right}
+.dugme{display:flex;justify-content:center;gap:8px;align-items:center;background:var(--murekkep);color:var(--fosfor);text-decoration:none;font-weight:700;border-radius:14px;padding:14px 16px;min-height:48px}
+.dugme:focus-visible{outline:3px solid var(--fosfor);outline-offset:3px}
+.kaynak,.not{color:var(--kursun);font-size:13.5px;margin:10px 0 0}
+.not{margin-top:4px}
+.bos{background:var(--beyaz);border:2px solid var(--kenar);border-radius:22px;padding:22px 20px}
+footer{color:var(--kursun);font-size:13.5px;margin-top:28px;border-top:2px solid var(--kenar);padding-top:16px}
+footer p{margin:0 0 8px}
+article[hidden]{display:none}
+.kontrol{margin:0 0 18px;display:grid;gap:10px}
+.kontrol label{font:700 13px/1 "Instrument Sans";letter-spacing:.09em;text-transform:uppercase;color:var(--kursun)}
+.kontrol input[type=search],.kontrol select{width:100%;min-height:48px;border:2px solid var(--kenar);border-radius:14px;background:var(--beyaz);color:var(--murekkep);font:600 16px "Instrument Sans",system-ui,sans-serif;padding:10px 14px}
+.kontrol input[type=search]{-webkit-appearance:none;appearance:none}
+.kontrol select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23151515' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.kontrol input:focus-visible,.kontrol select:focus-visible,.kontrol summary:focus-visible,.chip:focus-visible,.temizle:focus-visible{outline:3px solid var(--murekkep);outline-offset:2px}
+.sira{display:grid;gap:6px}
+.filtre{background:var(--beyaz);border:2px solid var(--kenar);border-radius:14px}
+.filtre summary{list-style:none;cursor:pointer;min-height:48px;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.filtre summary::-webkit-details-marker{display:none}
+.filtre summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--murekkep);border-bottom:2px solid var(--murekkep);transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .15s}
+.filtre[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.sayac{background:var(--fosfor);border-radius:99px;font:700 13px/1 "Instrument Sans";padding:6px 10px;margin-left:auto}
+.sayac[hidden]{display:none}
+.grup{padding:2px 14px 14px;display:grid;gap:8px}
+.chiplar{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;border:2px solid var(--kenar);border-radius:99px;background:var(--beyaz);color:var(--murekkep);font:600 15px "Instrument Sans",system-ui,sans-serif;padding:8px 14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--murekkep);border-color:var(--murekkep);color:var(--fosfor)}
+.chip small{font-weight:600;opacity:.65;margin-left:4px}
+.durum{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--kursun);font-size:14.5px;margin:0 0 14px}
+.temizle{min-height:44px;border:0;background:none;color:var(--murekkep);font:700 15px "Instrument Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0 4px}
+.temizle[hidden]{display:none}
+.yok{background:var(--beyaz);border:2px dashed var(--kenar);border-radius:22px;padding:22px 20px;margin-bottom:16px}
+.yok[hidden]{display:none}
+.yok p{margin:0 0 10px}
+@media (min-width:560px){.kontrol .ikili{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+</style>
+</head>
+<body>
+<div class="sar">
+  <header><img src="logo.png" alt="Kamu Alım Takip logosu" width="56" height="56"><div><div class="marka">Kamu Alım Takip</div><div class="alt">@kadrooapp</div></div></header>
+  <h1>Videolardaki ilanların <mark>resmi bağlantıları</mark></h1>
+  <p class="giris">Ara ve sırala; varsayılan sıra son başvuru tarihine göredir. Başvurmadan önce resmi ilan metnini mutlaka okuyun.</p>
+  
+  <section class="kontrol" id="kontrol" aria-label="İlanları ara ve sırala" hidden>
+    <div><label for="ara">Ara</label>
+    <input type="search" id="ara" placeholder="Ara: zabıta, tekniker, İzmir…" autocomplete="off" enterkeyhint="search"></div>
+    <div class="sira"><label for="sira">Sırala</label>
+    <select id="sira"><option value="yakin">Son başvuru: yakın tarih önce</option><option value="yeni">Yeni eklenen önce</option><option value="cok">Kadro sayısı: çok olan önce</option><option value="az">Kadro sayısı: az olan önce</option></select></div>
+  </section>
+  <p class="durum" aria-live="polite"><span id="durum">41 ilan</span><button type="button" class="temizle" id="temizle" hidden>Temizle</button></p>
+  <main id="liste">
+  <article id="acik-0300" data-bitis="2026-12-13" data-kadro="406" data-eklendi="2026-12-05" data-egitim="lise onlisans lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="doga koruma ve milli parklar genel mudurlugu doga koruma ve milli parklar 406 sozlesmeli personel alinacak lise · onlisans · lisans kpss lise p94 en az 50; onlisans p93 en az 70; lisans p3 en az 70 2026 kpss: lise pozisyonlarinda p94 en az 50, on lisans pozisyonlarinda p93 en az 70, lisans pozisyonlarinda p3 en az 70. on lisans ve lisans pozisyonlarinda, lise teknisyen kadrolarinda bolum sarti var; yalniz bir pozisyon tercih edilebilir. lise: temizlik, sofor ve asci icin tecrube; koruma ve guvenlik icin ozel guvenlik kimlik karti, en az 160 cm boy ve erkek olma sarti. orman muhafaza memuru: erkek. yazili veya sozlu sinav yok, kpss puan siralamasiyla alinir.">
+    <div class="ust"><span class="kurum">Doğa Koruma ve Milli Parklar</span><span class="etiket">Yarın son gün</span></div>
+    <h2>406 sözleşmeli personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>406</dd></div><div><dt>Son başvuru</dt><dd>13 Aralık, saat 23.59</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0069" data-bitis="2026-12-14" data-kadro="2" data-eklendi="2026-11-04" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="afyonkarahisar|kutahya|manisa|usak" data-ara="zafer kalkinma ajansi zafer kalkinma ajansi 2 uzman personel alinacak afyonkarahisar, kutahya, manisa, usak (merkez kutahya) lisans kpss ilgili puan turunden en az 80 (muhendislik p1-p2-p3; diger bolumler icin ayri turler) 1 uzman personel: muhendislik bolumleri veya sehir ve bolge planlama lisans mezunu. kpss p1, p2 veya p3&#x27;ten en az 80. 1 uzman personel: istatistik, ekonometri (p12/p13), iktisat (p14/p15), maliye (p19/p20), isletme (p24/p25), kamu yonetimi (p29/p30), uluslararasi iliskiler (p34/p35) veya calisma ekonomisi ve endustri iliskileri (p39/p40) lisans mezunu; kpss&#x27;den en az 80. ortak sart: yds/e-yds ingilizce en az 70 (son 5 yil; yokdil kabul edilmez). yalniz bir gruba basvurulur. seyahat engeli olmamali; sozlu sinavla alim.">
+    <div class="ust"><span class="kurum">Zafer Kalkınma Ajansı</span><span class="etiket">2 gün kaldı</span></div>
+    <h2>2 uzman personel alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Görev yeri</dt><dd>Afyonkarahisar, Kütahya, Manisa, Uşak (merkez Kütahya)</dd></div><div><dt>Son başvuru</dt><dd>14 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261104-4-7.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: Resmî Gazete</p>
+  </article>
+  <article id="acik-0254" data-bitis="2026-12-14" data-kadro="2" data-eklendi="2026-11-27" data-egitim="lisans" data-tur="Üniversite" data-sehir="" data-ara="selcuk universitesi rektorlugu selcuk univ. 2 selcuk universitesi sozlesmeli bilisim personeli alinacak lisans kpss p3 puan siralamasi 5 yil deneyim">
+    <div class="ust"><span class="kurum">Selçuk Üniv.</span><span class="etiket">2 gün kaldı</span></div>
+    <h2>2 selçuk üniversitesi sözleşmeli bilişim personeli alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Son başvuru</dt><dd>14 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0268" data-bitis="2026-12-14" data-kadro="5" data-eklendi="2026-11-29" data-egitim="lise onlisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="avrupa birligi baskanligi avrupa birligi 5 sozlesmeli destek personeli (sofor) alinacak lise · onlisans kpss en az 70 b sinifi ehliyet sart">
+    <div class="ust"><span class="kurum">Avrupa Birliği</span><span class="etiket">2 gün kaldı</span></div>
+    <h2>5 sözleşmeli destek personeli (şoför) alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>5</dd></div><div><dt>Son başvuru</dt><dd>14 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0282" data-bitis="2026-12-15" data-kadro="7" data-eklendi="2026-11-30" data-egitim="lise" data-tur="Üniversite" data-sehir="" data-ara="bandirma onyedi eylul universitesi bandirma onyedi eylul univ. 7 4/b sozlesmeli personel alim ilani (2026-02) alinacak lise kpss p94 en az 60 mesleki tecrube sarti var (pozisyona gore 3-6 ay).">
+    <div class="ust"><span class="kurum">Bandırma Onyedi Eylül Üniv.</span><span class="etiket">3 gün kaldı</span></div>
+    <h2>7 4/b sözleşmeli personel alım ilanı (2026-02) alınacak</h2>
+    <ul class="chips"><li>Lise</li><li>KPSS P94 en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>7</dd></div><div><dt>Son başvuru</dt><dd>15 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-6.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0295" data-bitis="2026-12-17" data-kadro="14" data-eklendi="2026-12-03" data-egitim="onlisans lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="karayollari genel mudurlugu karayollari sozlesmeli personel alim - 14 adet alinacak onlisans · lisans 2026 kpss en az 70 (lisans p3, onlisans tekniker p93) bolum sarti var (ilanda gecenler: elektronik ve haberlesme muhendisligi, insaat muhendisligi, harita muhendisligi, imalat muhendisligi vb.) bazi kadrolarda ehliyet sarti var bazi kadrolarda sertifika / kurs belgesi sarti var">
+    <div class="ust"><span class="kurum">Karayolları</span></div>
+    <h2>Sözleşmeli personel alım - 14 adet alınacak</h2>
+    <ul class="chips"><li>Önlisans · Lisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>14</dd></div><div><dt>Son başvuru</dt><dd>17 Aralık, saat 23.59</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0017" data-bitis="2026-12-18" data-kadro="9" data-eklendi="2026-10-28" data-egitim="onlisans" data-tur="Belediye" data-sehir="konya" data-ara="konya karatay belediye baskanligi karatay belediyesi 9 zabita memuru alinacak konya (karatay) onlisans kpss p93 en az 60 9 zabita memuru (g.i.h., 7-8. derece, memur), karatay belediye baskanligi, konya; kadin ve erkek adaylar basvurabilir. aranan ogrenim: onlisans; mahalli idareler, mahalli idareler (zabita), yerel yonetimler, pazarlama, pazarlama ve satis veya piyasa arastirmalari ve pazarlama programlarindan biri. kpss: 2026 kpss (b grubu) p93 puan turunden en az 60. ozel sartlar: en az b sinifi surucu belgesi; sinav tarihinde 30 yasini doldurmamis olmak; boy erkekte en az 1,67 m, kadinda en az 1,60 m; boyun 1 metreden fazla kismi ile kilo arasinda (+/-) 10 kg&#x27;dan fazla fark olmamasi. basvuru 14/12/2026 – 18/12/2026, mesai saatlerinde (08.00-17.00) aziziye mah. garaj cad. no:5 karatay/konya, insan kaynaklari ve egitim mudurlugune yalnizca sahsen; posta kabul edilmez. sinav sozlu ve uygulamali; sinava girecekler 25/12/2026&#x27;da ilan edilir.">
+    <div class="ust"><span class="kurum">Karatay Belediyesi</span></div>
+    <h2>9 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Önlisans</li><li>KPSS P93 en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>9</dd></div><div><dt>Görev yeri</dt><dd>Konya (Karatay)</dd></div><div><dt>Son başvuru</dt><dd>18 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.karatay.bel.tr/uploads/976c022f6261c7f8.docx" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: karatay.bel.tr</p>
+  </article>
+  <article id="acik-0224" data-bitis="2026-12-18" data-kadro="50" data-eklendi="2026-11-21" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="sosyal guvenlik kurumu baskanligi sosyal guvenlik kurumu 50 mufettis yardimciligi giris sinavi duyurusu 2026 alinacak lisans kpss p43 veya p48 en az 80 (2025 ya da 2026) bolum sarti var: hukuk, siyasal bilgiler, iktisat, isletme, iibf ve ilanda sayilan diger bolumler. 2025 ya da 2026 kpss p43 veya p48 puan turunden en az 80. 1 ocak 2027 itibariyla 35 yasini doldurmamis olmak. yazili sinav 16-17 ocak 2027, ardindan sozlu sinav.">
+    <div class="ust"><span class="kurum">Sosyal Güvenlik Kurumu</span></div>
+    <h2>50 müfettiş yardımcılığı giriş sınavı duyurusu 2026 alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>50</dd></div><div><dt>Son başvuru</dt><dd>18 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=6a34cb10-0ac0-41e0-a094-3ec83e29a644" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0269" data-bitis="2026-12-18" data-kadro="8" data-eklendi="2026-11-29" data-egitim="lise onlisans lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="hakimler ve savcilar kurulu hakimler ve savcilar kurulu 8 personel alinacak lise · onlisans · lisans 2026 kpss en az 70 7 veri hazirlama ve kontrol isletmeni + 1 istatistikci; lise, onlisans ve lisans mezunlari basvurabilir. 2026 kpss en az 70; sertifika yukleme sarti var. basvuru 14-18 aralik kariyer kapisi; klavye sinavi 9 ocak 2027, 5 kat aday cagrilir.">
+    <div class="ust"><span class="kurum">Hakimler ve Savcılar Kurulu</span></div>
+    <h2>8 personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>8</dd></div><div><dt>Son başvuru</dt><dd>18 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-4.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0309" data-bitis="2026-12-18" data-kadro="1" data-eklendi="2026-12-05" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="emniyet genel mudurlugu emniyet 1 sozlesmeli pilot (ucak) alinacak lisans">
+    <div class="ust"><span class="kurum">Emniyet</span></div>
+    <h2>1 sözleşmeli pilot (uçak) alınacak</h2>
+    <ul class="chips"><li>Lisans</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Son başvuru</dt><dd>18 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0319" data-bitis="2026-12-18" data-kadro="2" data-eklendi="2026-12-07" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="karayollari genel mudurlugu karayollari 2 mufettis yardimciligi alinacak lisans kpss en az 80">
+    <div class="ust"><span class="kurum">Karayolları</span></div>
+    <h2>2 müfettiş yardımcılığı alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Son başvuru</dt><dd>18 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-1.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0349" data-bitis="2026-12-20" data-kadro="128" data-eklendi="2026-12-12" data-egitim="lise onlisans lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="tarim ve orman bakanligi tarim ve orman bakanligi 128 sozlesmeli personel alinacak lise · onlisans · lisans kpss p94 puan siralamasi">
+    <div class="ust"><span class="kurum">Tarım ve Orman Bakanlığı</span></div>
+    <h2>128 sözleşmeli personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>128</dd></div><div><dt>Son başvuru</dt><dd>20 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0179" data-bitis="2026-12-21" data-kadro="26" data-eklendi="2026-11-14" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="savunma sanayii baskanligi savunma sanayii 26 proje bazli sozlesmeli personel alimi giris sinavi 2026 alinacak lisans kpss sarti yok bolum sarti var: muhendislik fakultelerinin ilanda sayilan bolumleri (4 yillik lisans). ilandaki ozel bilgi ve ihtisas alanlarinda en az 5 yil tecrube. son 2 yilda yds ingilizce en az 70 ya da denk belge. kpss sarti yok; giris sinavi sozlu.">
+    <div class="ust"><span class="kurum">Savunma Sanayii</span></div>
+    <h2>26 proje bazlı sözleşmeli personel alımı giriş sınavı 2026 alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS şartı yok</li></ul>
+    <dl><div><dt>Kadro</dt><dd>26</dd></div><div><dt>Son başvuru</dt><dd>21 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0245" data-bitis="2026-12-21" data-kadro="55" data-eklendi="2026-11-25" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="rekabet kurumu baskanligi rekabet kurumu 55 rekabet uzman yardimciligi alinacak lisans kpss a grubu en az 80 (kadroya gore puan turu) 15 genel, 15 iktisat, 15 hukuk, 10 bilisim kadrosu. bolum sarti var: kadroya gore iktisat, hukuk, isletme, bilgisayar muhendisligi vb. ilgili bolumler. kadroya gore kpss (a grubu) puan turunden en az 80; en yuksek puanli 300 (bilisimde 200) aday sinava cagrilir. 35 yasini doldurmamis olmak; yazili ve sozlu sinav.">
+    <div class="ust"><span class="kurum">Rekabet Kurumu</span></div>
+    <h2>55 rekabet uzman yardımcılığı alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>55</dd></div><div><dt>Son başvuru</dt><dd>21 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0312" data-bitis="2026-12-21" data-kadro="18" data-eklendi="2026-12-05" data-egitim="lise onlisans lisans" data-tur="Üniversite" data-sehir="" data-ara="selcuk universitesi rektorlugu selcuk univ. 18 sozlesmeli (4/b) personel alinacak lise · onlisans · lisans kpss en az 60 bolum sarti var (ilanda gecenler: beslenme ve diyetetik, dis hekimligi) bazi kadrolarda yas siniri var">
+    <div class="ust"><span class="kurum">Selçuk Üniv.</span></div>
+    <h2>18 sözleşmeli (4/b) personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>18</dd></div><div><dt>Son başvuru</dt><dd>21 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0317" data-bitis="2026-12-22" data-kadro="59" data-eklendi="2026-12-06" data-egitim="lise lisans" data-tur="Üniversite" data-sehir="" data-ara="istanbul universitesi-cerrahpasa rektorlugu istanbul univ.-cerrahpasa 59 sozlesmeli personel alim ilani (5 aralik 2026) alinacak lise · lisans kpss lise p94 en az 50; lisans p3 en az 70 56 kadro hemsire: lisans hemsirelik mezunu olmak, 2026 kpss p3 en az 70. 3 kadro (1 destek personeli, 2 teknisyen): meslek lisesi makine teknolojisi alani makine bakim onarim dali mezunu olmak, 2026 kpss p94 en az 50. onlisans mezunlarina kadro yok. son basvuru 22 aralik saat 13.00; aday basvuru bilgileri belgesi 25 aralik 17.00&#x27;ye kadar elden teslim edilir.">
+    <div class="ust"><span class="kurum">İstanbul Üniv.-cerrahpaşa</span></div>
+    <h2>59 sözleşmeli personel alım ilanı (5 aralık 2026) alınacak</h2>
+    <ul class="chips"><li>Lise · Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>59</dd></div><div><dt>Son başvuru</dt><dd>22 Aralık, saat 13.00</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0325" data-bitis="2026-12-22" data-kadro="23" data-eklendi="2026-12-08" data-egitim="lise onlisans lisans" data-tur="Üniversite" data-sehir="" data-ara="alanya alaaddin keykubat universitesi alanya alaaddin keykubat univ. 23 sozlesmeli personel alinacak lise · onlisans · lisans kpss lise p94 en az 60; onlisans p93 en az 60; lisans p3 en az 60 (psikolog ve makine muhendisi p3 70) bolum sarti var (ilanda gecenler: psikoloji, makine muhendisligi, imalat muhendisligi, siyaset bilimi ve kamu yonetimi) 35 yasini doldurmamis olmak cinsiyet sarti var (kadin)">
+    <div class="ust"><span class="kurum">Alanya Alaaddin Keykubat Üniv.</span></div>
+    <h2>23 sözleşmeli personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>23</dd></div><div><dt>Son başvuru</dt><dd>22 Aralık, saat 13.00</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-9.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="ilan-0071" data-bitis="2026-12-23" data-kadro="4" data-eklendi="2026-11-07" data-egitim="onlisans" data-tur="Belediye" data-sehir="" data-ara="ula belediye baskanligi ula belediyesi 4 zabita memuru alinacak onlisans kpss p93 puan siralamasi">
+    <div class="ust"><span class="kurum">Ula Belediyesi</span></div>
+    <h2>4 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Önlisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>4</dd></div><div><dt>Son başvuru</dt><dd>23 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kamuilan.sbb.gov.tr/" rel="noopener">Kurumun sitesini aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kamuilan.sbb.gov.tr</p><p class="not">Bu bağlantı kurumun ana sayfasıdır; ilan için duyurular bölümüne bakın.</p>
+  </article>
+  <article id="acik-0147" data-bitis="2026-12-23" data-kadro="4" data-eklendi="2026-11-07" data-egitim="onlisans" data-tur="Belediye" data-sehir="mugla" data-ara="mugla ili ula belediye baskanligi mugla ula belediyesi 4 zabita memuru alinacak mugla onlisans kpss p93 en az 70 30 yasini doldurmamis olmak b sinifi ehliyet sart boy siniri var">
+    <div class="ust"><span class="kurum">Muğla Ula Belediyesi</span></div>
+    <h2>4 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Önlisans</li><li>KPSS P93 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>4</dd></div><div><dt>Görev yeri</dt><dd>Muğla</dd></div><div><dt>Son başvuru</dt><dd>23 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261107-4-12.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0180" data-bitis="2026-12-23" data-kadro="1" data-eklendi="2026-11-14" data-egitim="lisans" data-tur="Belediye" data-sehir="nigde" data-ara="nigde ili bozkoy belediye baskanligi nigde bozkoy belediyesi 1 itfaiye eri alinacak nigde lisans kpss p3 en az 65 bolum sarti var (ilanda gecenler: egzersiz ve spor bilimleri, spor yoneticiligi, antrenorluk egitimi) 30 yasini doldurmamis olmak c sinifi ehliyet sart boy siniri var">
+    <div class="ust"><span class="kurum">Niğde Bozköy Belediyesi</span></div>
+    <h2>1 itfaiye eri alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 65</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Görev yeri</dt><dd>Niğde</dd></div><div><dt>Son başvuru</dt><dd>23 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-7.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0327" data-bitis="2026-12-23" data-kadro="20" data-eklendi="2026-12-08" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="kultur ve turizm bakanligi kultur ve turizm bakanligi 20 kultur ve turizm uzman yardimciligi yarisma sinav alinacak lisans 2025 ya da 2026 kpss en az 80 (p3 mimarlik/sbp/makine/cevre/sanat tarihi, p28 iktisat/isletme, p29 kamu yonetimi, p34 uluslararasi iliskiler) bolum sarti var (ilanda gecenler: mimarlik, sehir ve bolge planlama, makine muhendisligi, cevre muhendisligi vb.) 35 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">Kültür ve Turizm Bakanlığı</span></div>
+    <h2>20 kültür ve turizm uzman yardımcılığı yarışma sınav alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>20</dd></div><div><dt>Son başvuru</dt><dd>23 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0335" data-bitis="2026-12-23" data-kadro="4" data-eklendi="2026-12-10" data-egitim="lise onlisans lisans" data-tur="Üniversite" data-sehir="" data-ara="munzur universitesi rektorlugu munzur univ. 4-b sozlesmeli personel alinacak lise · onlisans · lisans kpss en az 60 bolum sarti var (ilanda gecenler: bilisim sistemleri muhendisligi, bilgisayar muhendisligi)">
+    <div class="ust"><span class="kurum">Munzur Üniv.</span></div>
+    <h2>4-b sözleşmeli personel alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>4</dd></div><div><dt>Son başvuru</dt><dd>23 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0258" data-bitis="2026-12-25" data-kadro="1" data-eklendi="2026-11-27" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="turkiye su enstitusu baskanligi turkiye su enstitusu 1 sozlesmeli personel alim ilani - bilgisayar muhendisi (istanbul) alinacak lisans kpss p3 en az 70 bolum sarti var (ilanda gecenler: universitelerin bilgisayar muhendisligi lisans, bilgisayar muhendisligi) yabanci dil sinavi sarti var">
+    <div class="ust"><span class="kurum">Türkiye Su Enstitüsü</span></div>
+    <h2>1 sözleşmeli personel alım ilanı - bilgisayar mühendisi (istanbul) alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Son başvuru</dt><dd>25 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0298" data-bitis="2026-12-25" data-kadro="11" data-eklendi="2026-12-03" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="yurtdisi turkler ve akraba topluluklar baskanligi yurtdisi turkler ve akraba topluluklar 11 alan uzmani alim ilani 2026 alinacak lisans yabanci dil sinavi sarti var bazi kadrolarda deneyim sarti var">
+    <div class="ust"><span class="kurum">Yurtdışı Türkler ve Akraba Topluluklar</span></div>
+    <h2>11 alan uzmanı alım ilanı 2026 alınacak</h2>
+    <ul class="chips"><li>Lisans</li></ul>
+    <dl><div><dt>Kadro</dt><dd>11</dd></div><div><dt>Son başvuru</dt><dd>25 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0345" data-bitis="2026-12-25" data-kadro="2" data-eklendi="2026-12-11" data-egitim="lisans" data-tur="Üniversite" data-sehir="" data-ara="canakkale onsekiz mart universitesi canakkale onsekiz mart univ. 2 sozlesmeli personel (657 sayili kanunun 4/b maddesi) alinacak lisans kpss p3 en az 60 bolum sarti var (ilanda gecenler: psikoloji)">
+    <div class="ust"><span class="kurum">Çanakkale Onsekiz Mart Üniv.</span></div>
+    <h2>2 sözleşmeli personel (657 sayılı kanunun 4/b maddesi) alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Son başvuru</dt><dd>25 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-13.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0350" data-bitis="2026-12-25" data-kadro="3" data-eklendi="2026-12-12" data-egitim="lise onlisans lisans" data-tur="Üniversite" data-sehir="" data-ara="marmara universitesi rektorlugu marmara univ. 3 sozlesmeli personel alimi ilani (11.12.2026) alinacak lise · onlisans · lisans kpss p94 puan siralamasi 35 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">Marmara Üniv.</span></div>
+    <h2>3 sözleşmeli personel alımı ilanı (11.12.2026) alınacak</h2>
+    <ul class="chips"><li>Lise · Önlisans · Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>3</dd></div><div><dt>Son başvuru</dt><dd>25 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0270" data-bitis="2026-12-28" data-kadro="5" data-eklendi="2026-11-29" data-egitim="lisans" data-tur="Belediye" data-sehir="istanbul" data-ara="istanbul buyuksehir belediye baskanligi istanbul su ve kanalizasyon idaresi genel mudurlugu istanbul buyuksehir belediyesi baskanligi istanb 5 mufettis yardimcisi alinacak istanbul lisans kpss p48 en az 70 bolum sarti var (ilanda gecenler: hukuk, siyasal bilgiler, iktisat, isletme vb.) 35 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">İstanbul Büyükşehir Belediyesi Başkanlığı İstanb</span></div>
+    <h2>5 müfettiş yardımcısı alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P48 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>5</dd></div><div><dt>Görev yeri</dt><dd>İstanbul</dd></div><div><dt>Son başvuru</dt><dd>28 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-6.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0341" data-bitis="2026-12-28" data-kadro="2" data-eklendi="2026-12-10" data-egitim="lise" data-tur="Üniversite" data-sehir="" data-ara="bursa teknik universitesi rektorlugu bursa teknik univ. 2 sozlesmeli destek personeli alinacak lise kpss p94 en az 70 35 yasini doldurmamis olmak cinsiyet sarti var (kadin)">
+    <div class="ust"><span class="kurum">Bursa Teknik Üniv.</span></div>
+    <h2>2 sözleşmeli destek personeli alınacak</h2>
+    <ul class="chips"><li>Lise</li><li>KPSS P94 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Son başvuru</dt><dd>28 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0328" data-bitis="2026-12-30" data-kadro="6" data-eklendi="2026-12-08" data-egitim="onlisans lisans yukseklisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="kultur ve turizm bakanligi kultur ve turizm bakanligi 6 sozlesmeli restorator alinacak onlisans · lisans · yuksek lisans bolum sarti var (ilanda gecenler: mimari restorasyon)">
+    <div class="ust"><span class="kurum">Kültür ve Turizm Bakanlığı</span></div>
+    <h2>6 sözleşmeli restoratör alınacak</h2>
+    <ul class="chips"><li>Önlisans · Lisans · Yüksek lisans</li></ul>
+    <dl><div><dt>Kadro</dt><dd>6</dd></div><div><dt>Son başvuru</dt><dd>30 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4-12.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0271" data-bitis="2026-12-31" data-kadro="35" data-eklendi="2026-11-29" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="saglik bakanligi teftis kurulu baskanligi saglik bakanligi teftis kurulu 35 mufettis yardimciligi alinacak lisans kpss en az 80">
+    <div class="ust"><span class="kurum">Sağlık Bakanlığı Teftiş Kurulu</span></div>
+    <h2>35 müfettiş yardımcılığı alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>35</dd></div><div><dt>Son başvuru</dt><dd>31 Aralık</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261128-4-10.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0329" data-bitis="2026-12-31" data-kadro="24" data-eklendi="2026-12-08" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="tarim ve orman bakanligi tarim ve orman bakanligi 24 tarim ve orman uzman yardimciligi yarisma sinav alinacak lisans kpss en az 70 (2025 ya da 2026; bolume gore puan turu) bolum sarti var: ilandaki nitelik tablosunda yer alan 4 yillik bolumler. bolume gore kpss puan turunden en az 70 (2025 veya 2026 kpss). son 5 yilda yds/e-yds&#x27;den en az (d) duzeyi (ingilizce, rusca veya cince) ya da denk belge. 35 yasini doldurmamis olmak; yazili sinav 21 subat 2027, ardindan sozlu.">
+    <div class="ust"><span class="kurum">Tarım ve Orman Bakanlığı</span></div>
+    <h2>24 tarım ve orman uzman yardımcılığı yarışma sınav alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>24</dd></div><div><dt>Son başvuru</dt><dd>31 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0352" data-bitis="2026-12-31" data-kadro="7" data-eklendi="2026-12-12" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="nukleer duzenleme kurumu baskanligi nukleer duzenleme kurumu 7 nukleer duzenleme kurumu personel alinacak lisans kpss p3 en az 80 bolum sarti var (ilanda gecenler: iktisat, isletme, iktisadi ve idari bilimler fakultesi)">
+    <div class="ust"><span class="kurum">Nükleer Düzenleme Kurumu</span></div>
+    <h2>7 nükleer düzenleme kurumu personel alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>7</dd></div><div><dt>Son başvuru</dt><dd>31 Aralık</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0148" data-bitis="2027-01-05" data-kadro="4" data-eklendi="2026-11-07" data-egitim="lisans" data-tur="Belediye" data-sehir="antalya" data-ara="antalya ili gundogmus belediye baskanligi antalya gundogmus belediyesi 4 memur alinacak antalya lisans kpss p3 en az 60 bolum sarti var (ilanda gecenler: mimarlik, maliye, isletme, muhasebe ve finansal yonetim vb.) bazi kadrolarda ehliyet sarti var cinsiyet sarti var (erkek)">
+    <div class="ust"><span class="kurum">Antalya Gündoğmuş Belediyesi</span></div>
+    <h2>4 memur alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 60</li></ul>
+    <dl><div><dt>Kadro</dt><dd>4</dd></div><div><dt>Görev yeri</dt><dd>Antalya</dd></div><div><dt>Son başvuru</dt><dd>5 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261107-4-11.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0272" data-bitis="2027-01-08" data-kadro="1" data-eklendi="2026-11-29" data-egitim="lisans" data-tur="Belediye" data-sehir="karaman" data-ara="karaman ili basyayla belediye baskanligi karaman basyayla belediyesi 1 sozlesmeli personel alinacak karaman lisans kpss p3 en az 75 bolum sarti var (ilanda gecenler: insaat muhendisligi) b sinifi ehliyet sart">
+    <div class="ust"><span class="kurum">Karaman Başyayla Belediyesi</span></div>
+    <h2>1 sözleşmeli personel alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 75</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Görev yeri</dt><dd>Karaman</dd></div><div><dt>Son başvuru</dt><dd>8 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-8.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0273" data-bitis="2027-01-08" data-kadro="90" data-eklendi="2026-11-29" data-egitim="onlisans lisans" data-tur="Belediye" data-sehir="bursa" data-ara="bursa buyuksehir belediye baskanligi bursa buyuksehir belediyesi 90 zabita memuru alinacak bursa onlisans · lisans kpss onlisans p93 en az 70; lisans p3 en az 70 45 onlisans (erkek, kpss p93 en az 70) + 45 lisans (ilandaki programlar, kpss p3 en az 70). b sinifi surucu belgesi, 30 yasini doldurmamis olmak ve boy sarti. basvuru 4-8 ocak 2027.">
+    <div class="ust"><span class="kurum">Bursa Büyükşehir Belediyesi</span></div>
+    <h2>90 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Önlisans · Lisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>90</dd></div><div><dt>Görev yeri</dt><dd>Bursa</dd></div><div><dt>Son başvuru</dt><dd>8 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-7.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0313" data-bitis="2027-01-08" data-kadro="1" data-eklendi="2026-12-05" data-egitim="lise" data-tur="Belediye" data-sehir="bolu" data-ara="bolu ili gerede belediye baskanligi bolu gerede belediyesi 1 zabita memuru alinacak bolu lise kpss p94 en az 70 bolum sarti var (ilanda gecenler: ortaogretim kurumlarinin halkla iliskiler, halkla iliskiler ve organizasyon hizmetleri, kimya teknolojisi alanlarinin herhangi) 30 yasini doldurmamis olmak b sinifi ehliyet sart boy siniri var">
+    <div class="ust"><span class="kurum">Bolu Gerede Belediyesi</span></div>
+    <h2>1 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Lise</li><li>KPSS P94 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Görev yeri</dt><dd>Bolu</dd></div><div><dt>Son başvuru</dt><dd>8 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-15.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0333" data-bitis="2027-01-08" data-kadro="3" data-eklendi="2026-12-09" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="turkiye cumhuriyeti devlet demiryollari isletmesi genel mudurlugu turkiye cumhuriyeti devlet demiryollari isletmes 3 kisilik mufettis yardimcisi alinacak lisans kpss p48 en az 70 35 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">Türkiye Cumhuriyeti Devlet Demiryolları İşletmes</span></div>
+    <h2>3 kişilik müfettiş yardımcısı alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P48 en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>3</dd></div><div><dt>Son başvuru</dt><dd>8 Ocak</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0353" data-bitis="2027-01-08" data-kadro="10" data-eklendi="2026-12-12" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="hazine ve maliye bakanligi hazine ve maliye bakanligi 10 stajyer muhasebat kontrolorlugu alinacak lisans kpss p48 en az 80 bolum sarti var (ilanda gecenler: iktisadi ve idari bilimler fakultesi, siyasal bilgiler fakultesi, iktisat fakultesi, isletme fakultesi vb.) 35 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">Hazine ve Maliye Bakanlığı</span></div>
+    <h2>10 stajyer muhasebat kontrolörlüğü alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P48 en az 80</li></ul>
+    <dl><div><dt>Kadro</dt><dd>10</dd></div><div><dt>Son başvuru</dt><dd>8 Ocak</dd></div></dl>
+    <a class="dugme" href="https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: kariyerkapisi.gov.tr</p>
+  </article>
+  <article id="acik-0314" data-bitis="2027-01-11" data-kadro="2" data-eklendi="2026-12-05" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="ankara kalkinma ajansi ankara kalkinma ajansi 2 personel alinacak lisans kpss p3 puan siralamasi">
+    <div class="ust"><span class="kurum">Ankara Kalkınma Ajansı</span></div>
+    <h2>2 personel alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS şartı: pozisyona göre</li></ul>
+    <dl><div><dt>Kadro</dt><dd>2</dd></div><div><dt>Son başvuru</dt><dd>11 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-14.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0287" data-bitis="2027-01-20" data-kadro="40" data-eklendi="2026-12-01" data-egitim="lisans" data-tur="Diğer kurumlar" data-sehir="" data-ara="gelir idaresi baskanligi gelir idaresi 40 devlet gelir uzman yardimciligi giris sinavi ilani i- sinava iliskin bilgiler alinacak lisans kpss a grubu (p17, p18, p22, p23, p47, p48) en az 70 bolum sarti var: hukuk, siyasal bilgiler, iktisat, isletme, iibf ve ilanda sayilan diger bolumler. kpss a grubu p17, p18, p22, p23, p47 veya p48 puan turunden en az 70. 35 yasini doldurmamis olmak; on basvuru 13-20 ocak 2027.">
+    <div class="ust"><span class="kurum">Gelir İdaresi</span></div>
+    <h2>40 devlet gelir uzman yardımcılığı giriş sınavı ilanı ı- sınava ilişkin bilgiler alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS en az 70</li></ul>
+    <dl><div><dt>Kadro</dt><dd>40</dd></div><div><dt>Son başvuru</dt><dd>20 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-9.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  <article id="acik-0343" data-bitis="2027-01-20" data-kadro="1" data-eklendi="2026-12-10" data-egitim="lisans" data-tur="Belediye" data-sehir="nigde" data-ara="nigde ili bozkoy belediye baskanligi nigde bozkoy belediyesi 1 zabita memuru alinacak nigde lisans kpss p3 en az 65 bolum sarti var (ilanda gecenler: egzersiz ve spor bilimleri) 30 yasini doldurmamis olmak">
+    <div class="ust"><span class="kurum">Niğde Bozköy Belediyesi</span></div>
+    <h2>1 zabıta memuru alınacak</h2>
+    <ul class="chips"><li>Lisans</li><li>KPSS P3 en az 65</li></ul>
+    <dl><div><dt>Kadro</dt><dd>1</dd></div><div><dt>Görev yeri</dt><dd>Niğde</dd></div><div><dt>Son başvuru</dt><dd>20 Ocak</dd></div></dl>
+    <a class="dugme" href="https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-17.pdf" rel="noopener">Resmi ilanı aç <span aria-hidden="true">↗</span></a>
+    <p class="kaynak">Kaynak: resmigazete.gov.tr</p>
+  </article>
+  </main>
+  <div class="yok" id="yok" hidden><p><strong>Bu aramaya uyan ilan yok.</strong></p><p>Yazımı değiştirmeyi deneyin.</p><button type="button" class="temizle" id="yok-temizle">Aramayı temizle</button></div>
+  <footer>
+    <p>Bu sayfa bağımsız bir bilgilendirmedir; bir kamu kurumu değildir. Bilgiler resmi ilan metinlerinden derlenir, hata olabilir. Geçerli olan her zaman resmi ilandır.</p>
+    <p>Son güncelleme: 12 Aralık 2026, 09.30</p>
+  </footer>
+</div>
+<script>
+(function(){
+  var liste=document.getElementById('liste'); if(!liste) return;
+  var kartlar=[].slice.call(liste.querySelectorAll('article')); if(!kartlar.length) return;
+  var kutu=document.getElementById('kontrol'); kutu.hidden=false;
+  var TR={'ı':'i','ç':'c','ğ':'g','ö':'o','ş':'s','ü':'u','â':'a','î':'i','û':'u'};
+  function norm(s){return String(s||'').replace(/İ/g,'i').replace(/I/g,'ı').toLowerCase().replace(/[ıçğöşüâîû]/g,function(c){return TR[c];});}
+  var q=document.getElementById('ara'), sira=document.getElementById('sira');
+  var durum=document.getElementById('durum'), temizle=document.getElementById('temizle'), yok=document.getElementById('yok');
+  var simdi=new Date(), bugun=Date.UTC(simdi.getFullYear(),simdi.getMonth(),simdi.getDate());
+  kartlar.forEach(function(k,i){
+    k._i=i; k._ara=k.getAttribute('data-ara');
+    var b=k.getAttribute('data-bitis'); k._kalan=b?Math.round((Date.UTC(+b.slice(0,4),+b.slice(5,7)-1,+b.slice(8,10))-bugun)/86400000):null;
+    var d=k.getAttribute('data-kadro'); k._kadro=d===''?null:+d; k._eklendi=k.getAttribute('data-eklendi')||'';
+  });
+  function gorunur(k,terimler){return !terimler.some(function(t){return k._ara.indexOf(t)<0;});}
+  var SIRALAR={
+    yakin:function(a,b){return (a._kalan===null)-(b._kalan===null)||a._kalan-b._kalan||a._i-b._i;},
+    yeni:function(a,b){return b._eklendi<a._eklendi?-1:b._eklendi>a._eklendi?1:a._i-b._i;},
+    cok:function(a,b){return (a._kadro===null)-(b._kadro===null)||b._kadro-a._kadro||a._i-b._i;},
+    az:function(a,b){return (a._kadro===null)-(b._kadro===null)||a._kadro-b._kadro||a._i-b._i;}
+  };
+  function uygula(){
+    var terimler=norm(q.value).split(/\s+/).filter(Boolean);
+    var gor=kartlar.filter(function(k){var g=gorunur(k,terimler); k.hidden=!g; return g;});
+    kartlar.slice().sort(SIRALAR[sira.value]).forEach(function(k){liste.appendChild(k);});
+    var etkin=terimler.length>0;
+    temizle.hidden=!etkin&&sira.value==='yakin';
+    durum.firstChild.textContent=etkin?gor.length+' ilan gösteriliyor (toplam '+kartlar.length+')':kartlar.length+' ilan';
+    yok.hidden=gor.length>0;
+  }
+  [q,sira].forEach(function(e){e.addEventListener('input',uygula);});
+  function sifirla(){ q.value=''; sira.value='yakin'; uygula(); q.focus(); }
+  temizle.addEventListener('click',sifirla);
+  document.getElementById('yok-temizle').addEventListener('click',sifirla);
+  q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault(); q.blur();}});
+  uygula();
+})();
+</script>
+</body>
+</html>
